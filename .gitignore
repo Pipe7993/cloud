@@ -1,0 +1,49 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.Python
+.venv
+venv/
+env/
+backend/.venv/
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+
+# VS Code
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Pytest / coverage
+.pytest_cache/
+coverage/
+htmlcov/
+
+# Mypy
+.mypy_cache/
+
+# Node
+node_modules/
+frontend/node_modules/
+dist/
+build/
+
+# Environment variables
+.env
+.env.*
+
+# Media / uploads
+backend/media/
+frontend/public/media/
+
+# Logs
+*.log
+
+# JetBrains
+.idea/
